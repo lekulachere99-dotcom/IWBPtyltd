@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>IWB PTY LTD website</title>
+</head>
+<body>
+
+<header class="menu-header">
+    <div class="logo">IWP PTY LTD </div>
+    <ul>
+    	<div class="nav-bar">
+
+     <a href="index.html" class="active">Home</a>
+     <a href="services.html">Services</a>
+     <a href="contact.html">Contact</a>
+    </div>
+
+    </ul>
+    
+
+    <div class="hamburger" onclick=" toggleMenu() ">
+       ☰
+    </div>
+  </header>
+
+  <div class="ham-mobile" id="hammobile">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contacts</a>
+  </div>
+  <script>
+    function toggleMenu(){
+      const menu=document.getElementById('hammobile');
+      menu.classList.toggle('show');
+    }
+  </script>
+
+    <h1>Forging a Sustainable Future</h1>
+    <h2>The battle against electronic waste</h2>
+   <div class="learn-more">
+     <a href="about.html"> <button class="about.html">Learn more</button></a>
+   </div>
+   
+
+<footer class="footer-form">
+	<p> &copy;@2023 IWB PTY LTD. All rigts reserved</p>
+  <a href="contact.html">contact us</a>
+</footer>
+
+</body>
+</html>

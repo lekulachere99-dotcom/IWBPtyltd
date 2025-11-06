@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>contact</title>
+</head>
+<body>
+	<header class="menu-header">
+    <div class="logo"></div>
+    <ul>
+    	<div class="nav-bar">
+
+     <a href="index.html" class="active">Home</a>
+     <a href="service.html">Services</a>
+     <a href="contact.html">Contact</a>
+    </div>
+
+    </ul>
+    
+
+    <div class="hamburger" onclick=" toggleMenu() ">
+       ☰
+    </div>
+  </header>
+
+  <div class="ham-mobile" id="hammobile">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contacts</a>
+  </div>
+  <script>
+    function toggleMenu(){
+      const menu=document.getElementById('hammobile');
+      menu.classList.toggle('show');
+    }
+  </script>
+   
+
+<footer class="footer-form">
+	<p> &copy;@2023 IWB PTY LTD. All rigts reserved</p>
+  <a href="contact.html">contact us</a>
+</footer>
+
+</body>
+</html>

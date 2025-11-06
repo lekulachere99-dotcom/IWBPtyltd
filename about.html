@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>about</title>
+</head>
+<body>
+	<header class="menu-header">
+    <div class="logo">IWP PTY LTD </div>
+    <ul>
+    	<div class="nav-bar">
+
+     <a href="index.html" class="active">Home</a>
+     <a href="service.html">Services</a>
+     <a href="contact.html">Contact</a>
+    </div>
+
+    </ul>
+    
+
+    <div class="hamburger" onclick=" toggleMenu() ">
+       ☰
+    </div>
+  </header>
+
+  <div class="ham-mobile" id="hammobile">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contacts</a>
+  </div>
+  <script>
+    function toggleMenu(){
+      const menu=document.getElementById('hammobile');
+      menu.classList.toggle('show');
+    }
+  </script>
+
+
+	<div class="home"><button class="click"><a href="index.html">home</a></button></div>
+
+	<div class="grid-container">
+		<p class="intro">E-waste is one of the fastest growing solid waste streams in the world,Here at IWB PTY LTD, We fight to get rid of e-waste by : </p>
+
+		<p> </p>
+
+		<p>Reduce and Reuse: Postpone unnecessary upgrades, repair malfunctioning devices, and reuse electronics by donating or selling them to individuals, schools, or charities </p>
+
+		<p>Choose Refurbished Electronics: Opt for refurbished laptops, smartphones, and other equipment, which reduces environmental impact and supports the circular economy </p>
+
+
+	</div>
+<footer class="footer-form">
+	<p> &copy;@2023 IWB PTY LTD. All rigts reserved</p>
+  <a href="contact.html">contact us</a>
+</footer>
+</body>
+</html>
